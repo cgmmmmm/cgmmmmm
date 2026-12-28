@@ -7,10 +7,11 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Education** 2nd year Bachelor Degree in Information Technology (Honours) (Software System Development) student at Tunku Abdul Rahman University of Management and Technology.
+- 🎓 **Education:** 2nd year Bachelor Degree in Information Technology (Honours) (Software System Development) student at Tunku Abdul Rahman University of Management and Technology.
 - 🌱 **Currently learning:** Embedded Systems, Electronics, Machine Learning
-- 🛠️ **Hobby**: Tinkering with Electronics, Weightlifting
-- ⚡ **Fun fact:** I naturally reason from first principles.
+- 🛠️ **Hobby:** Tinkering with Electronics, Weightlifting
+- 📜 **Philosophy:** I reason from first principles, ab-initio.
+- ⚡ **Fun fact:** C++ guy and love food. 
 
 ### 🔗 Connect with me
 
@@ -25,7 +26,7 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center"><a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="60" height="60"/></a></td>
+      <td align="center"><a href="https://isocpp.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="60" height="60"/></a></td>
       <td align="center"><a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="60" height="60"/></a></td>
       <td align="center"><a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="60" height="60"/></a></td>
       <td align="center"><a href="https://nodejs.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="60" height="60"/></a></td>
